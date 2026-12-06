@@ -12,7 +12,8 @@ description: Agent workflow, verification, and context efficiency
 - Never read or index generated, build, or vendored output: `build/`, `.dart_tool/`, `*.g.dart`, `*.freezed.dart`, `ios/Pods`, `android/.gradle`, `.venv/`, `__pycache__/`, `node_modules/`, `dist/`, lockfiles, logs, binaries.
 - Don't re-read files already in context. Don't paste large files or logs back to the user.
 - Keep replies and diffs short. Don't restate unchanged code, don't narrate the obvious.
-- Update `ARCHITECTURE.md` when you add a feature or move folders (one line).
+- **If `ARCHITECTURE.md` is missing**, create it in the project root after your first exploration of the repo (skip secrets and generated/build folders). Max 100 lines, with these sections: Purpose, Stack, Folder map, Features (name, path, entry point, dependencies), Project-specific conventions, Commands (run/test/codegen/lint), Gotchas. Env variable names only, never values.
+- Keep `ARCHITECTURE.md` current: when you add a feature or move folders, update it in one line.
 
 ## Before coding
 - Read the surrounding code and match its existing patterns, naming, and style.
